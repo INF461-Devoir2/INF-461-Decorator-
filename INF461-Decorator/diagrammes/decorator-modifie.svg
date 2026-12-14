@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="600.0" y="42" text-anchor="middle" font-family="Arial" font-size="27" font-weight="bold" fill="#183153">Décorateur — variante avec luminosité</text>
+<line x1="100.0" y1="375.0" x2="360.0" y2="365.0" stroke="#52657a" stroke-width="2.4"/>
+<line x1="360.0" y1="365.0" x2="640.0" y2="185.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="500.0" y="267.0" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">implémente</text>
+<line x1="360.0" y1="365.0" x2="650.0" y2="430.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="505.0" y="389.5" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">implémente</text>
+<line x1="650.0" y1="430.0" x2="360.0" y2="365.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="505.0" y="389.5" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">enveloppe</text>
+<line x1="650.0" y1="430.0" x2="950.0" y2="150.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="800.0" y="282.0" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">spécialise</text>
+<line x1="650.0" y1="430.0" x2="950.0" y2="290.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="800.0" y="352.0" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">spécialise</text>
+<line x1="650.0" y1="430.0" x2="950.0" y2="440.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="800.0" y="427.0" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">spécialise</text>
+<line x1="650.0" y1="430.0" x2="950.0" y2="590.0" stroke="#52657a" stroke-width="2.4"/>
+<text x="800.0" y="502.0" text-anchor="middle" font-family="Arial" font-size="15" fill="#52657a">spécialise</text>
+<rect x="30" y="330" width="140" height="90" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="30" y="330" width="140" height="42" rx="9" fill="#dce9f5"/>
+<path d="M30 372 H170" stroke="#25476a" stroke-width="1.5"/>
+<text x="100.0" y="357" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">Client</text>
+<text x="100.0" y="398" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">utilise Fenetre</text>
+<rect x="260" y="300" width="200" height="130" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="260" y="300" width="200" height="42" rx="9" fill="#dce9f5"/>
+<path d="M260 342 H460" stroke="#25476a" stroke-width="1.5"/>
+<text x="360.0" y="327" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153"><<interface>> Fenetre</text>
+<text x="360.0" y="368" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">dessiner()</text>
+<text x="360.0" y="391" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">decrire()</text>
+<rect x="530" y="130" width="220" height="110" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="530" y="130" width="220" height="42" rx="9" fill="#dce9f5"/>
+<path d="M530 172 H750" stroke="#25476a" stroke-width="1.5"/>
+<text x="640.0" y="157" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">FenetreSimple</text>
+<text x="640.0" y="198" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">dessiner()</text>
+<text x="640.0" y="221" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">decrire()</text>
+<rect x="530" y="360" width="240" height="140" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="530" y="360" width="240" height="42" rx="9" fill="#dce9f5"/>
+<path d="M530 402 H770" stroke="#25476a" stroke-width="1.5"/>
+<text x="650.0" y="387" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">DecorateurFenetre</text>
+<text x="650.0" y="428" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">- fenetre : Fenetre</text>
+<rect x="820" y="100" width="260" height="100" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="820" y="100" width="260" height="42" rx="9" fill="#dce9f5"/>
+<path d="M820 142 H1080" stroke="#25476a" stroke-width="1.5"/>
+<text x="950.0" y="127" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">CurseurVertical</text>
+<text x="950.0" y="168" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">défilement vertical</text>
+<rect x="820" y="240" width="260" height="100" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="820" y="240" width="260" height="42" rx="9" fill="#dce9f5"/>
+<path d="M820 282 H1080" stroke="#25476a" stroke-width="1.5"/>
+<text x="950.0" y="267" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">CurseurHorizontal</text>
+<text x="950.0" y="308" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">défilement horizontal</text>
+<rect x="820" y="390" width="260" height="100" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="820" y="390" width="260" height="42" rx="9" fill="#dce9f5"/>
+<path d="M820 432 H1080" stroke="#25476a" stroke-width="1.5"/>
+<text x="950.0" y="417" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">AugmenterLuminosite</text>
+<text x="950.0" y="458" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">luminosité + niveau</text>
+<rect x="820" y="540" width="260" height="100" rx="9" fill="#f3f7fb" stroke="#25476a" stroke-width="2.2"/>
+<rect x="820" y="540" width="260" height="42" rx="9" fill="#dce9f5"/>
+<path d="M820 582 H1080" stroke="#25476a" stroke-width="1.5"/>
+<text x="950.0" y="567" text-anchor="middle" font-family="Arial" font-size="19" font-weight="bold" fill="#183153">DiminuerLuminosite</text>
+<text x="950.0" y="608" text-anchor="middle" font-family="Arial" font-size="15" fill="#243447">luminosité - niveau</text>
+</svg>

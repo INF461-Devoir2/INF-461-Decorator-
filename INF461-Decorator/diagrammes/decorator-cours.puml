@@ -1,0 +1,20 @@
+@startuml
+skinparam classAttributeIconSize 0
+class Client
+interface Fenetre {
+  + dessiner() : String
+  + decrire() : String
+}
+class FenetreSimple
+abstract class DecorateurFenetre {
+  # fenetre : Fenetre
+}
+class DecorateurCurseurVertical
+class DecorateurCurseurHorizontal
+Client --> Fenetre
+Fenetre <|.. FenetreSimple
+Fenetre <|.. DecorateurFenetre
+DecorateurFenetre o--> Fenetre : enveloppe
+DecorateurFenetre <|-- DecorateurCurseurVertical
+DecorateurFenetre <|-- DecorateurCurseurHorizontal
+@enduml
